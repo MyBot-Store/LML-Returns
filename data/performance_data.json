@@ -1,16 +1,16 @@
 {
-  "last_updated": "2027-01-01 02:17 UTC",
+  "last_updated": "2027-01-02 02:18 UTC",
   "metrics": {
     "starting_balance": 7956.97,
-    "ending_balance": 6302.03,
-    "total_return_pct": -20.8,
-    "sharpe_ratio": -1.94,
-    "max_drawdown_pct": 25.44,
-    "win_rate_pct": 46.7,
-    "profit_factor": 0.76,
-    "total_trades": 105,
+    "ending_balance": 6208.85,
+    "total_return_pct": -21.97,
+    "sharpe_ratio": -2.06,
+    "max_drawdown_pct": 25.81,
+    "win_rate_pct": 46.2,
+    "profit_factor": 0.75,
+    "total_trades": 106,
     "winning_trades": 49,
-    "losing_trades": 56
+    "losing_trades": 57
   },
   "equity_curve": [
     {
@@ -382,6 +382,11 @@
       "date": "2026-12-30",
       "balance": 6302.03,
       "daily_pnl": -161.24
+    },
+    {
+      "date": "2026-12-31",
+      "balance": 6208.85,
+      "daily_pnl": -93.18
     }
   ]
 }
